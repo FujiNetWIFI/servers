@@ -35,6 +35,7 @@ var DefaultGameServerDetails = GameServer{
 		{Platform: "model2", Url: "tnfs://ec.tnfs.io/model2/fujitzee.imd"},
 		{Platform: "nes", Url: "tnfs://ec.tnfs.io/nes/fujitzee.nes"},
 		{Platform: "atari5200", Url: "tnfs://ec.tnfs.io/atari5200/fujitzee.a52"},
+		{Platform: "atari2600", Url: "tnfs://ec.tnfs.io/atari2600/fujitzee.a26"},
 	},
 }
 

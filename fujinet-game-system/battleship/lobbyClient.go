@@ -33,6 +33,7 @@ var DefaultGameServerDetails = GameServer{
 		{Platform: "ti99", Url: "https://ftp.whtech.com/TIPI/FBS1"},
 		{Platform: "intv", Url: "tnfs://ec.tnfs.io/intv/fbs.rom"},
 		{Platform: "atari5200", Url: "tnfs://ec.tnfs.io/atari5200/fbs.a52"},
+		{Platform: "atari2600", Url: "tnfs://ec.tnfs.io/atari2600/fbs.a26"},
 	},
 }
 
