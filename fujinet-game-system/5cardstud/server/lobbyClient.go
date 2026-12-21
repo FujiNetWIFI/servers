@@ -25,7 +25,7 @@ var DefaultGameServerDetails = GameServer{
 	Clients: []GameClient{
 		{Platform: "atari", Url: "tnfs://ec.tnfs.io/atari/5card.xex"},
 		{Platform: "apple2", Url: "tnfs://ec.tnfs.io/apple2/5card.po"},
-		{Platform: "adam", Url: "TNFS://apps.irata.online/Coleco_Adam/Games/fcs.ddp"},
+		{Platform: "adam", Url: "TNFS://ec.tnfs.io/adam/fcs.ddp"},
 		{Platform: "msdos", Url: "tnfs://ec.tnfs.io/msdos/fcs.img"},
 		{Platform: "coco", Url: "tnfs://ec.tnfs.io/coco/fcs.dsk"},
 		{Platform: "ti99", Url: "https://ftp.whtech.com/TIPI/FCS1"},
