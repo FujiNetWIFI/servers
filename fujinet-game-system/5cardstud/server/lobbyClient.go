@@ -34,6 +34,7 @@ var DefaultGameServerDetails = GameServer{
 		{Platform: "nes", Url: "tnfs://ec.tnfs.io/nes/fcs.nes"},
 		{Platform: "atari5200", Url: "tnfs://ec.tnfs.io/atari5200/fcs.a52"},
 		{Platform: "atari2600", Url: "tnfs://ec.tnfs.io/atari2600/fcs.a26"},
+		{Platform: "x16", Url: "https://github.com/veranda-x16/veranda/wiki/Games-Lobby"},
 	},
 }
 

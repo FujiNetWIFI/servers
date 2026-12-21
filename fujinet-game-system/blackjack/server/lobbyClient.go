@@ -24,6 +24,7 @@ var DefaultGameServerDetails = GameServer{
 		{Platform: "msdos", Url: "tnfs://ec.tnfs.io/msdos/blkjack.img"},
 		{Platform: "coco", Url: "tnfs://ec.tnfs.io/coco/blkjack.dsk"},
 		{Platform: "model2", Url: "tnfs://ec.tnfs.io/model2/blkjack.imd"},
+		{Platform: "x16", Url: "https://github.com/veranda-x16/veranda/wiki/Games-Lobby"},
 	},
 }
 

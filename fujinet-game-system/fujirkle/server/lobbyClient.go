@@ -32,6 +32,7 @@ var DefaultGameServerDetails = GameServer{
 		{Platform: "intv", Url: "tnfs://ec.tnfs.io/intv/fujirkle.rom"},
 		{Platform: "adam", Url: "tnfs://ec.tnfs.io/adam/fujirkle.ddp"},
 		{Platform: "model2", Url: "tnfs://ec.tnfs.io/model2/fujirkle.imd"},
+		{Platform: "x16", Url: "https://github.com/veranda-x16/veranda/wiki/Games-Lobby"},
 	},
 }
 
